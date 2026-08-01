@@ -6,6 +6,7 @@
 #include <ctime>
 #include <random> // time() rand() pairing
 #include <vector>
+using namespace std;
 
 class DataBase{
     private:
@@ -14,8 +15,8 @@ class DataBase{
         ifstream readFile;
     public:
         int userRegister(const string& fileName); // registers user.
-        void readDataBase(const string& fileName);
-        void addToFile(User& user);
+        void readDataBase(const string& fileName); // reads the file
+        void addToFile(User& container); 
 };
 
 
