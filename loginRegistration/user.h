@@ -5,7 +5,12 @@
 #include <string>
 #include <limits>
 #include <iostream>
-using namespace std;
+using std::string;
+using std::cin;
+using std::endl;
+using std::cout;
+using std::numeric_limits;
+using std::streamsize;
 
 class User{
     private:

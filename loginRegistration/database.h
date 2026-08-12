@@ -6,8 +6,9 @@
 #include <ctime>
 #include <random> // time() rand() pairing
 #include <vector>
-using namespace std;
-
+using std::ofstream;
+using std::ifstream;
+using std::ios;
 class DataBase{
     private:
         string filename;

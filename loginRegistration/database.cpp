@@ -28,7 +28,7 @@ void DataBase::addToFile(User& container){
         container.registration();
         writeFile << container.returnUserName() << "|" << container.returnPassWord() << "|" << container.returnAnswer() << endl;
     }
-    cout << endl << "all done!" << endl;
+    cout << endl << "all done!" << endl << "\n";
 }
 
 void DataBase::readDataBase(const string& fileName){
@@ -38,10 +38,12 @@ void DataBase::readDataBase(const string& fileName){
         cout << "Could not open file for reading" << endl;
         return;
     }
-    cout << fileName << endl;
+    cout << fileName << ": " << endl;
     string line;
     while(getline(readFile, line)){
-        cout << "\n" << fileName << ": " << line << endl;       
+        cout << "\n" << line << endl;       
     }
+
+    cout << "\n";
     readFile.close();
 }
